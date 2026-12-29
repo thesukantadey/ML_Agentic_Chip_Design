@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "If you use this reading list, please cite it as below."
+title: "ML / Agentic Chip Design: A Curated List of ML and Agentic Chip Design Papers from 2020 Onwards"
+type: dataset
+authors:
+  - family-names: Dey
+    given-names: Sukanta
+year: 2026
+url: "https://thesukantadey.github.io/ML_Agentic_Chip_Design/"
+repository-code: "https://github.com/thesukantadey/ML_Agentic_Chip_Design"
