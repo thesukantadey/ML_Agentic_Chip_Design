@@ -101,7 +101,31 @@ fetch('https://raw.githubusercontent.com/thesukantadey/ML_Agentic_Chip_Design/ma
     return response.text();
   })
   .then(function (md) {
-    document.getElementById('readme').innerHTML = marked.parse(md, { gfm: true });
+    var root = document.getElementById('readme');
+    root.innerHTML = marked.parse(md, { gfm: true });
+    var used = {};
+    root.querySelectorAll('h1, h2, h3, h4').forEach(function (heading) {
+      var base = heading.textContent.toLowerCase().trim()
+        .replace(/<[^>]*>/g, '')
+        .replace(/[^\w\s-]/g, '')
+        .replace(/\s+/g, '-')
+        .replace(/-+/g, '-');
+      var id = base;
+      var n = 1;
+      while (used[id] || document.getElementById(id)) {
+        id = base + '-' + n;
+        n++;
+      }
+      used[id] = true;
+      heading.id = id;
+    });
+    function goToHash() {
+      if (!location.hash) return;
+      var target = document.getElementById(decodeURIComponent(location.hash.slice(1)));
+      if (target) target.scrollIntoView();
+    }
+    goToHash();
+    window.addEventListener('hashchange', goToHash);
   })
   .catch(function () {
     document.getElementById('readme').textContent = 'The reading list could not be loaded from README.md.';
