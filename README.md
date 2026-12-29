@@ -26,6 +26,7 @@ The three papers this index opened with. They are also in the domain tables belo
 | Long-Horizon Analog Design Bench | [Analog and mixed-signal circuits](#analog-and-mixed-signal-circuits), 2026 | [arXiv:2609.33356](https://arxiv.org/abs/2609.33356) · [Site](https://analog-design-bench.tokenzhang.com/) · [Code](https://github.com/Arcadia-1/analog-design-bench) |
 | LLM Agents Can Beat Commercial EDA Tool from Scratch | [Placement, routing, timing, and QoR](#placement-routing-timing-and-qor), 2026 | [arXiv:2612.35488](https://arxiv.org/abs/2612.35488) |
 | BeyondDRC: Stress-Testing LLM Agents Against Human Experts in Analog IC Layout | [Analog and custom layout](#analog-and-custom-layout), 2026 | [arXiv:2612.35410](https://arxiv.org/abs/2612.35410) · [Code](https://github.com/LiixTT/BeyondDRC) |
+| Razavi-Bench: Tracking AI Progress in Analog Circuit Reasoning | [Analog and mixed-signal circuits](#analog-and-mixed-signal-circuits), 2026 | [arXiv:2611.20935](https://arxiv.org/abs/2611.20935) · [Site](https://razavi-bench.tokenzhang.com/) |
 
 ## Recent
 
@@ -148,6 +149,7 @@ Topology, sizing, schematic generation, and circuit-level agents. Layout papers 
 | 2026 | IEEE TCAS-I | EEsizer: LLM-Based AI Agent for Sizing of Analog and Mixed Signal Circuit | [IEEE](https://doi.org/10.1109/tcsi.2025.3646359) |
 | 2026 | IEEE ISCAS | EEschematic: Multimodal-LLM Agent for Schematic Generation of Analog Circuits | [IEEE](https://doi.org/10.1109/iscas66217.2026.11562002) |
 | 2026 | arXiv | RFChipAgent: Multi-Agentic AI Flow for Analog/RF Chip Design | [2610.10858](https://arxiv.org/abs/2610.10858) |
+| 2026 | arXiv | Razavi-Bench: Tracking AI Progress in Analog Circuit Reasoning | [2611.20935](https://arxiv.org/abs/2611.20935) · [Site](https://razavi-bench.tokenzhang.com/) |
 | 2026 | arXiv, AAAI 2027 | AnalogTriage: Repair-Routing Orchestration for Analog Circuit Generation | [2612.23942](https://arxiv.org/abs/2612.23942) · [Code](https://github.com/jellyfish-caption/AnalogTriage) |
 
 ## Analog and custom layout
