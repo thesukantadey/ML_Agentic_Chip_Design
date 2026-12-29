@@ -9,7 +9,7 @@ Maintained by [Sukanta Dey](https://github.com/thesukantadey).
 
 [![Maintained by Sukanta Dey](https://img.shields.io/badge/Maintained_by-Sukanta_Dey-0f766e?style=for-the-badge)](https://github.com/thesukantadey)
 
-[Featured](#featured) · [Recent](#recent) · [Surveys](#surveys-and-domain-models) · [RTL](#rtl-generation) · [Verification](#verification-testbench-and-debug) · [Analog circuits](#analog-and-mixed-signal-circuits) · [Analog layout](#analog-and-custom-layout) · [Placement and timing](#placement-routing-timing-and-qor) · [Cells and datapath](#standard-cell-layout-and-datapath) · [Power grid](#power-grid-and-reliability) · [Full flow](#full-flow-agents-and-design-data)
+[Featured](#featured) · [Recent](#recent) · [Open problems](#open-problems) · [Surveys](#surveys-and-domain-models) · [RTL](#rtl-generation) · [Verification](#verification-testbench-and-debug) · [Analog circuits](#analog-and-mixed-signal-circuits) · [Analog layout](#analog-and-custom-layout) · [Placement and timing](#placement-routing-timing-and-qor) · [Cells and datapath](#standard-cell-layout-and-datapath) · [Power grid](#power-grid-and-reliability) · [Full flow](#full-flow-agents-and-design-data)
 
 </div>
 
@@ -46,6 +46,26 @@ The closest follow-ons and the later 2026 additions. Same papers as in the domai
 | Graph-grounded analog testbench agent (AAAI 2027) | [Verification, testbench, and debug](#verification-testbench-and-debug), 2026 | [arXiv:2612.14480](https://arxiv.org/abs/2612.14480) |
 | VeriPower | [Verification, testbench, and debug](#verification-testbench-and-debug), 2026 | [arXiv:2612.01084](https://arxiv.org/abs/2612.01084) |
 | IC-Atlas | [Full-flow agents and design data](#full-flow-agents-and-design-data), 2026 | [arXiv:2612.04375](https://arxiv.org/abs/2612.04375) |
+
+## Open problems
+
+Legal Verilog, a DRC-clean layout, and a netlist that simulates once are now common results. The open problems are the ones the 2024–2026 benchmarks still fail.
+
+**Electrical closure for analog design.** On Analog Design Bench, full-specification pass rates run from 5.3% to 98.7%. Most failures are electrical. A matching reference topology helps. A generic skill document does little. The open problem is finishing a hours-long sizing loop against the spec.
+
+**Analog layout a human would sign.** BeyondDRC finds frontier agents passing basic verification, then losing to expert layouts on at least one stress test for 94.5% of those passing layouts. Via redundancy is almost always missing. AMS-LayoutBench and AnalogLayoutWorld point at the same hole: mismatch, connectivity, and layout quality past a binary DRC score.
+
+**EDA tools written by agents, beyond a few designs.** One 2026 result reports agent-written placement and routing beating OpenROAD and a commercial flow on seven RISC-V designs. MetaEDA-Bench still treats building RTL, placement, clock-tree, routing, and DRC-repair tools as an unsolved evaluation. Transfer across blocks and PDKs is open.
+
+**RTL-to-GDS that survives signoff.** FluxBench, SILICONBENCH, and IC-Atlas ask whether an agent can finish synthesis, placement, routing, and ECO, then meet coupled constraints. Scheduling an existing QoR loop, as in Retrieve, Schedule, Reflect, leaves ownership of signoff open.
+
+**Verification that is safe to trust.** Assertion generation, mutation testing, and testbench repair are active. The open problem is a checker that catches real failures and does not reject correct RTL.
+
+**Predictors wired into the agent.** Power-grid and CircuitNet models already predict electromigration, IR drop, congestion, and timing. Layout agents still do not use that class of model to choose the next edit. Reliability failures in BeyondDRC are the same effects those models were built to see.
+
+**Evidence the flow already wrote down.** EDATracer exists because scripts, logs, netlists, extraction, LVS, and signoff reports are still hard for an agent to use.
+
+**A shared definition of done.** The new benchmarks are small, mostly one open PDK, and they do not yet share one closure metric across analog, digital, and signoff.
 
 ## Surveys and domain models
 
