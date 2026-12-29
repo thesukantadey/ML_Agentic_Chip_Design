@@ -212,9 +212,26 @@ Sukanta Dey's ML-for-EDA papers.
 | 2026 | arXiv | SILICONBENCH-V1.0: Benchmarking Agents on Full-Stack Front-to-Back Silicon Engineering | [2612.20526](https://arxiv.org/abs/2612.20526) |
 | 2026 | arXiv | MetaEDA-Bench: Can AI Agents Build the Tools That Design Chips? | [2612.35130](https://arxiv.org/abs/2612.35130) · [Site](https://metaeda-bench.com/) |
 
+## How to cite
+
+Cite this page if you use the reading list. Cite the individual papers for any result you rely on.
+
+```bibtex
+@misc{dey2026mlagentic,
+  author       = {Sukanta Dey},
+  title        = {{ML / Agentic Chip Design}: A Curated List of {ML} and Agentic Chip Design Papers from 2020 Onwards},
+  year         = {2026},
+  howpublished = {\url{https://thesukantadey.github.io/ML_Agentic_Chip_Design/}},
+  note         = {GitHub: \url{https://github.com/thesukantadey/ML_Agentic_Chip_Design}}
+}
+```
+
+
 ---
 
 <div align="center">
+
+  
 
 **This page is maintained by [Sukanta Dey](https://github.com/thesukantadey).**
 
