@@ -224,6 +224,7 @@ Cite this page if you use the reading list. Cite the individual papers for any r
   howpublished = {\url{https://thesukantadey.github.io/ML_Agentic_Chip_Design/}},
   note         = {GitHub: \url{https://github.com/thesukantadey/ML_Agentic_Chip_Design}}
 }
+PDF: [dey2026-ml-agentic-chip-design.pdf](https://github.com/thesukantadey/ML_Agentic_Chip_Design/blob/main/dey2026-ml-agentic-chip-design.pdf)
 ```
 
 
